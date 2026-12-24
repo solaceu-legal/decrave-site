@@ -1,0 +1,23 @@
+# Decrave
+
+> Decrave is an iPhone quit-smoking app for people who are still smoking or between quit attempts. No quit date required: it helps with one cigarette craving at a time, and the cumulative count of cravings beaten never resets after a slip.
+
+## Key facts
+- Core craving tools are free: one-tap SOS (urge surfing, breathing, redirection), logging, cravings-beaten counter, daily actions, reduction plan, headline stats. In the middle of a craving you never hit a paywall.
+- No account or sign-up. Records stay on your devices and, when available, in your private iCloud database.
+- A slip does not erase progress: cravings beaten only go up. Momentum can dip after a slip but never resets to zero.
+- Reminders are optional.
+- iPhone only, 10 languages. Decrave is a wellness and habit-tracking tool, not medical treatment.
+
+## Pages
+- [Home](https://decrave.net/): positioning, features, pricing, FAQ
+- [Free 1-minute craving exercise](https://decrave.net/sos/): try SOS in the browser, no download
+- [Guides](https://decrave.net/guides/): craving, trigger, and progress guides with sources
+- [Quit smoking without a quit date](https://decrave.net/guides/quit-smoking-without-a-quit-date.html)
+- [What to do when a cigarette craving hits](https://decrave.net/guides/what-to-do-when-cigarette-craving-hits.html)
+- [Smoked one cigarette while quitting?](https://decrave.net/guides/smoking-slip-doesnt-erase-progress.html)
+- [Quit smoking app with no paywall and no account](https://decrave.net/guides/quit-smoking-app-no-paywall-no-account.html)
+- [Support](https://decrave.net/support.html)
+
+## Download
+- [App Store](https://apps.apple.com/app/apple-store/id6801961627)
