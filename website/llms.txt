@@ -10,6 +10,8 @@
 - iPhone only, 10 languages. Decrave is a wellness and habit-tracking tool, not medical treatment.
 
 ## Pages
+- [Quit smoking savings calculator](https://decrave.net/tools/quit-smoking-savings-calculator/)
+- [Printable smoking tracker](https://decrave.net/tools/printable-smoking-tracker/)
 - [Home](https://decrave.net/): positioning, features, pricing, FAQ
 - [Free 1-minute craving exercise](https://decrave.net/sos/): try SOS in the browser, no download
 - [Guides](https://decrave.net/guides/): craving, trigger, and progress guides with sources

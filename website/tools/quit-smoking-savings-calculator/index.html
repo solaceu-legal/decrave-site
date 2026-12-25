@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quit smoking savings calculator | Free tools by Decrave</title>
+<meta name="description" content="See how much you could save by quitting or cutting down. Adjust the sample numbers to match your day.">
+<link rel="canonical" href="https://decrave.net/tools/quit-smoking-savings-calculator/"><link rel="icon" href="/favicon.svg">
+<meta property="og:title" content="Quit smoking savings calculator | Decrave"><meta property="og:type" content="website"><meta property="og:url" content="https://decrave.net/tools/quit-smoking-savings-calculator/"><meta property="og:description" content="See how much you could save by quitting or cutting down. Adjust the sample numbers to match your day."><meta property="og:image" content="https://decrave.net/assets/og.png">
+<link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/tools/tools.css">
+</head><body><header class="site-header"><div class="wrap"><a class="brand" href="/"><img class="brand-mark" alt="" src="/favicon.svg">Decrave</a><a href="/guides/">All guides ↗</a></div></header>
+<main class="wrap"><span class="eyebrow">Free tools &nbsp; / &nbsp; Decrave</span><h1>Quit smoking savings calculator</h1><p class="intro">See how much you could save by quitting or cutting down. Adjust the sample numbers to match your day.</p>
+<div class="grid"><section>
+<h2>Your numbers</h2>
+<div class="fields">
+<label>Currency<select id="currency"><option>USD</option><option>GBP</option><option>EUR</option><option>CAD</option><option>AUD</option><option>NZD</option><option>INR</option><option>CNY</option><option>JPY</option><option>CHF</option><option>SEK</option><option>BRL</option><option>MXN</option><option>PLN</option><option>HKD</option><option>SGD</option><option>ZAR</option></select></label>
+<label>Price per pack<input required type="number" min="0.01" max="1000000" step="0.01" inputmode="decimal" id="price" value="10"></label>
+<label>In each pack<input required type="number" min="1" max="1000" inputmode="numeric" id="pack" value="20"></label>
+<label>Smoked per day<input required type="number" min="0" max="500" step="any" inputmode="decimal" id="daily" value="10"></label>
+</div>
+<label>New daily target<input required type="number" min="0" step="any" inputmode="decimal" id="target" value="0"></label>
+<p>Use 0 for quitting. For cutting down, enter how many you’d still smoke. Changing currency only changes the label.</p>
+</section>
+<section class="result"><div aria-live="polite"><span class="eyebrow">Estimated yearly savings</span>
+<strong id="annual">—</strong><div id="note"></div>
+<div class="line">One day <b id="day">—</b></div><div class="line">30 days <b id="month">—</b></div><div class="line">Five years <b id="five">—</b></div></div>
+<button class="btn btn-primary" type="button" id="copy" disabled>Copy savings summary</button>
+<p role="status" id="status"></p><noscript>Enable JavaScript to update the estimate.</noscript></section></div>
+<h2>How the estimate works</h2><p>Divide the pack price by the number of cigarettes in it. Multiply by the number you skip each day. At $10 for 20, skipping five saves $2.50 a day, or $912.50 over 365 days. We use a constant price and 365 days per year, excluding other costs.</p>
+<p>Everything is calculated in this tab. This page doesn’t store or send your entries. The copy button includes savings amounts only.</p>
+<script src="calculator.js" defer></script>
+<nav class="links" aria-label="More tools"><a href="/tools/printable-smoking-tracker/">Printable smoking tracker →</a> <a href="/sos/">One-minute craving exercise →</a></nav>
+<footer><h2>Want to keep track on your iPhone?</h2><p>Log cravings in Decrave and keep your previous wins after a slip. Core tools are free, with optional Pro reports.</p>
+<a class="btn btn-ghost" href="https://apps.apple.com/app/apple-store/id6801961627">View on the App Store</a></footer></main></body></html>
