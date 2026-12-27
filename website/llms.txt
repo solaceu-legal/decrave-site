@@ -6,7 +6,10 @@
 - Core craving tools are free: one-tap SOS (urge surfing, breathing, redirection), logging, cravings-beaten counter, daily actions, reduction plan, headline stats. In the middle of a craving you never hit a paywall.
 - No account or sign-up. Records stay on your devices and, when available, in your private iCloud database.
 - A slip does not erase progress: cravings beaten only go up. Momentum can dip after a slip but never resets to zero.
-- Reminders are optional.
+- Pro adds detailed reports, Trigger Radar, peak-hour insights, smart reminders and CSV export. Reminders are optional. Anonymous app analytics are off by default.
+- [How trigger percentages work](https://decrave.net/guides/how-to-identify-smoking-triggers.html#reading-trigger-counts): includes both outcomes and excludes entries without a trigger from the denominator.
+- [After a slip](https://decrave.net/guides/smoking-slip-doesnt-erase-progress.html#progress-count): the count is cumulative, not a smoke-free streak.
+- [Privacy](https://decrave.net/privacy-policy.html)
 - iPhone only, 10 languages. Decrave is a wellness and habit-tracking tool, not medical treatment.
 
 ## Pages
